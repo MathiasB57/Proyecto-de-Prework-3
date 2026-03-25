@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p id="excusa">My dog ate my homework</p>
+</body>
+</html>
+<script>
+let who = ['The dog', 'My grandma', 'The mailman', 'My bird'];
+let action = ['ate', 'peed', 'crushed', 'broke'];
+let what = ['my homework', 'my phone', 'the car'];
+let when = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
+
+function generarExcusa() {
+    let randomwho = Math.floor(Math.random() * 4);
+    let randomaction = Math.floor(Math.random() * 4);
+    let randomwhat = Math.floor(Math.random() * 3);
+    let randomwhen = Math.floor(Math.random() * 5);
+
+    let excusa = who[randomwho] + " " +
+                 action[randomaction] + " " +
+                 what[randomwhat] + " " +
+                 when[randomwhen];
+
+    document.getElementById("excusa").innerHTML = excusa;
+}
+
+// Llamamos la función directamente
+generarExcusa();
+
+</script>
